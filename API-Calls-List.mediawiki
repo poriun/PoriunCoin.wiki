@@ -290,4 +290,4 @@ If 'account' is specified, assign address to that account. || Y/N
 See [https://github.com/bitcoin/bitcoin/blob/62f2d769e45043c1f262ed45babb70fe237ad2bb/src/rpc/protocol.h#L30 rpcprotocol.h] for the list of error codes and their meanings.
 
 
-*  Credit goes to : [PIVX Community]
+*  Credit goes to : PIVX Community
